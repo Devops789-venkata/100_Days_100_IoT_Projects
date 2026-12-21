@@ -6,7 +6,6 @@
 
 **Full project**: https://github.com/kritishmohapatra/micropidash
 
-**Author:** [Kritish Mohapatra]  
 
 
 ---
@@ -213,10 +212,8 @@ As an **Electrical Engineering student**, I built **micropidash** to simplify Mi
 If you find bugs, have feature ideas, or want to optimize the code further, feel free to open an **issue** or submit a **pull request**! Let's build the future of embedded systems together.
 
 ---
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-->[GitHub](https://github.com/kritishmohapatra)  
--> kritishmohapatra06norisk@gmail.com  
+**Venkataramana Budisetti**
 
- *Made with passion for Embedded Systems and MicroPython learners.*
+DevOps and IOT and Robotics Engineer

@@ -101,10 +101,11 @@ Sensor values may vary based on:
 - Sensor calibration techniques  
 - Real-world IoT weather monitoring concepts  
 ---
-##  Author
-**Kritish Mohapatra**  
-MicroPython | ESP32 | Embedded Systems | IoT Projects  
-GitHub: [https://github.com/kritishmohapatra]
+## Author
+
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

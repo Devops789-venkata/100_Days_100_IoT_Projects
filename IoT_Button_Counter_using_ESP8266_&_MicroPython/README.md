@@ -94,8 +94,8 @@ When pressed → logic goes **LOW (0)**, triggering the action.
 
 ---
 
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-MicroPython | ESP32 | Embedded Systems | IoT Projects  
-GitHub: [https://github.com/kritishmohapatra]
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer

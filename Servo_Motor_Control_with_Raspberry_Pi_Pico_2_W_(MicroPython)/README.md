@@ -88,11 +88,11 @@ Live simulation of this project is available here:
 - OLED display for **real-time angle visualization**
 - Servo integration with sensors (**Ultrasonic / AQI**)
 
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-MicroPython | ESP32 | Embedded Systems | IoT Projects  
-GitHub: [https://github.com/kritishmohapatra]
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

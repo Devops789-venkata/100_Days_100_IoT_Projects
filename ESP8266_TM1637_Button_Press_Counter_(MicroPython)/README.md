@@ -104,9 +104,8 @@ If the display ever shows wrong digits, you only fix the function — not the en
 - Store the count value in **EEPROM / Flash**  
 - Use two buttons (**Increment + Decrement**) for full control  
 
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-MicroPython | ESP32 | Embedded Systems | IoT Projects  
-GitHub: [https://github.com/kritishmohapatra]
+**Venkataramana Budisetti**
 
+DevOps and IOT and Robotics Engineer

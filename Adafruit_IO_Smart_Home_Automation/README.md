@@ -162,13 +162,11 @@ secrets.py
 ---
 
 *Built with MicroPython on ESP32 | Part of 100 Days 100 IoT Projects*
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-B.Tech Electrical Engineering (3rd Year)  
-IoT | Embedded Systems | MicroPython | ESP32  
+**Venkataramana Budisetti**
 
----
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

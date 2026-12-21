@@ -86,11 +86,11 @@ Use configuration files or environment variables whenever possible.
 
 ---
 
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-MicroPython | ESP32 | Embedded Systems | IoT Projects  
-GitHub: [https://github.com/kritishmohapatra]
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

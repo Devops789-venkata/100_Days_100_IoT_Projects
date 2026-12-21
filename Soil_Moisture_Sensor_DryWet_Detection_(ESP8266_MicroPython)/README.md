@@ -89,11 +89,11 @@ This project demonstrates how to interface a **soil moisture sensor** with an **
 - Send data to cloud (ThingSpeak / Blynk)  
 - Web dashboard using ESP8266  
 
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-MicroPython | ESP32 | Embedded Systems | IoT Projects  
-GitHub: [https://github.com/kritishmohapatra]
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

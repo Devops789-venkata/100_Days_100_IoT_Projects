@@ -188,13 +188,11 @@ print(i2c.scan())  # Expected output: [60]  (0x3C)
 ## License
 
 This project is open source and free to use for educational and personal purposes.
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-B.Tech Electrical Engineering (3rd Year)  
-IoT | Embedded Systems | MicroPython | ESP32
+**Venkataramana Budisetti**
 
----
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

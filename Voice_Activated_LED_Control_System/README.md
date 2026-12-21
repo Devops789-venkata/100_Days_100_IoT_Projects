@@ -111,8 +111,8 @@ Here's the circuit diagram for this project:
 * Add features to control more complex LED animations.
 
 
-## 🧑‍💻 Author
+## Author
 
-**Kritish Mohapatra**  
-MicroPython | ESP32 | Embedded Systems | IoT Projects  
-GitHub: [https://github.com/kritishmohapatra]
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer

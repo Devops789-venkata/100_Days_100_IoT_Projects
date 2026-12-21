@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1720"/><stop offset="1" stop-color="#142d34"/></linearGradient><radialGradient id="glow"><stop stop-color="hsl(212 83% 58%)" stop-opacity=".26"/><stop offset="1" stop-color="hsl(212 83% 58%)" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="560" fill="url(#bg)"/><circle cx="665" cy="210" r="290" fill="url(#glow)"/>
+<g fill="none" stroke="hsl(212 70% 62%)" stroke-opacity=".28" stroke-width="2"><path d="M0 95h170l38 38h154"/><path d="M900 410H730l-44-44H590"/><path d="M120 560V440l48-48h90"/><path d="M820 0v115l-58 58h-62"/><circle cx="170" cy="95" r="5" fill="#70e0c0"/><circle cx="730" cy="410" r="5" fill="#70e0c0"/></g>
+<path d="M580 327c-34 0-58-22-58-51 0-27 20-48 48-51 10-41 47-68 89-62 34 5 58 31 64 63 35-2 63 20 63 51 0 29-24 50-57 50z" fill="#102126" stroke="hsl(212 78% 65%)" stroke-width="7"/><g fill="none" stroke="#70e0c0" stroke-width="7" stroke-linecap="round"><path d="M630 287q45-46 90 0m-70 18q25-26 50 0"/><circle cx="675" cy="321" r="5" fill="#d8f56a" stroke="none"/></g><path d="M540 382h270M565 382v23m220-23v23" stroke="#43636a" stroke-width="6"/><circle cx="567" cy="431" r="11" fill="#70e0c0"/><circle cx="786" cy="431" r="11" fill="hsl(212 78% 65%)"/><text x="624" y="430" fill="#c6d6d3" font-family="Arial,sans-serif" font-size="18">PUBLISH · SUBSCRIBE</text>
+<text x="66" y="94" fill="#70e0c0" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">PROJECT 01 · SMART HOME</text>
+<text x="66" y="395" fill="#f3f7f5" font-family="Arial,sans-serif" font-size="34" font-weight="700">Adafruit IO MQTT LED Control — …</text>
+<text x="66" y="440" fill="#9db0b4" font-family="Arial,sans-serif" font-size="19">Raspberry Pi Pico 2W · connected ideas, built with hardware.</text>
+</svg>

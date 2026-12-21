@@ -76,13 +76,11 @@ This is Day 100 of the 100 Days 100 IoT Projects challenge, built on the Vichara
 - ShrikeFi uses GPIO6 and GPIO7 for I2C (Qwiic connector)
 - The ShrikeFi MCU user LED is on GPIO21
 - This project uses only the ESP32-S3 side of the ShrikeFi; FPGA integration is planned as a future extension
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-B.Tech Electrical Engineering (3rd Year)  
-IoT | Embedded Systems | MicroPython | ESP32  
+**Venkataramana Budisetti**
 
----
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

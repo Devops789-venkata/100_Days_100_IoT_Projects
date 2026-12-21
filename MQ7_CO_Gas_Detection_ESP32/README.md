@@ -72,11 +72,11 @@ The system reads analog values from the MQ-7 sensor after a warm-up period and c
 - Integration into a complete **Air Quality Monitoring System**
 
 
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-MicroPython | ESP32 | Embedded Systems | IoT Projects  
-GitHub: [https://github.com/kritishmohapatra]
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

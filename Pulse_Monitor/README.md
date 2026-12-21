@@ -81,11 +81,10 @@ Upload `main.py` to ESP32 and run it. Place finger on the pulse sensor and watch
 
 
 ## Author
-**Kritish Mohapatra**  
-B.Tech Electrical Engineering (3rd Year)  
-IoT | Embedded Systems | MicroPython | ESP32  
 
----
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

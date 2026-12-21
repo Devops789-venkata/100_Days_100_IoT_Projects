@@ -148,7 +148,6 @@ MIT — free to use, hack, and share!
 
 ---
 
-Made with love by **Kritish Mohapatra**
 
 ---
 
@@ -162,3 +161,9 @@ It helps others discover the project.
 If you want to support development:
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-red?style=flat&logo=github-sponsors)](https://github.com/sponsors/kritishmohapatra)
+
+## Author
+
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer

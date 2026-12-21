@@ -34,13 +34,11 @@ Change the `INTERVAL` variable in `main.py` to control how often a new joke is f
 [JokeAPI v2](https://v2.jokeapi.dev/) - Programming category, no API key required.
 
 
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-B.Tech Electrical Engineering (3rd Year)  
-IoT | Embedded Systems | MicroPython | ESP32  
+**Venkataramana Budisetti**
 
----
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

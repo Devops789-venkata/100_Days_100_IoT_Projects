@@ -89,12 +89,8 @@ This project is open-source and free to use for learning and educational purpose
 
 ---
 
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-Third Year B.Tech, Electrical Engineering  
-📡 Focused on IoT, Embedded Systems, and MicroPython Projects  
+**Venkataramana Budisetti**
 
----
-
-⭐ If you like this project, give it a **star** on GitHub and follow for more IoT projects!
+DevOps and IOT and Robotics Engineer

@@ -108,13 +108,11 @@ PASSWORD = b'your_mqtt_password'
 - If the MQTT connection drops, the Pico will automatically reset and attempt to reconnect.
 - Make sure port 1883 is open in your Oracle Cloud VM's security list and firewall rules.
 - The `machine` module must be imported for the reconnect reset to work.
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-B.Tech Electrical Engineering (3rd Year)  
-IoT | Embedded Systems | MicroPython | ESP32  
+**Venkataramana Budisetti**
 
----
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

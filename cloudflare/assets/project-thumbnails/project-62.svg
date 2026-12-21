@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1720"/><stop offset="1" stop-color="#142d34"/></linearGradient><radialGradient id="glow"><stop stop-color="hsl(199 83% 58%)" stop-opacity=".26"/><stop offset="1" stop-color="hsl(199 83% 58%)" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="560" fill="url(#bg)"/><circle cx="665" cy="210" r="290" fill="url(#glow)"/>
+<g fill="none" stroke="hsl(199 70% 62%)" stroke-opacity=".28" stroke-width="2"><path d="M0 95h170l38 38h154"/><path d="M900 410H730l-44-44H590"/><path d="M120 560V440l48-48h90"/><path d="M820 0v115l-58 58h-62"/><circle cx="170" cy="95" r="5" fill="#70e0c0"/><circle cx="730" cy="410" r="5" fill="#70e0c0"/></g>
+<circle cx="675" cy="255" r="110" fill="#102126" stroke="hsl(199 78% 65%)" stroke-width="8"/><circle cx="675" cy="255" r="7" fill="#d8f56a"/><path d="M675 174v81l62 38" stroke="#70e0c0" stroke-width="10" stroke-linecap="round"/><g stroke="#66858a" stroke-width="5"><path d="M675 158v17m0 160v17m-110-97h17m186 0h17"/></g><path d="M560 400q115-68 230 0" fill="none" stroke="hsl(199 78% 65%)" stroke-width="5" stroke-dasharray="9 12"/><text x="610" y="425" fill="#d9e7e2" font-family="Arial,sans-serif" font-size="18">NETWORK TIME SYNC</text>
+<text x="66" y="94" fill="#70e0c0" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">PROJECT 62 · ROBOTICS</text>
+<text x="66" y="395" fill="#f3f7f5" font-family="Arial,sans-serif" font-size="34" font-weight="700">NTP Synchronized Clock ESP32 + …</text>
+<text x="66" y="440" fill="#9db0b4" font-family="Arial,sans-serif" font-size="19">ESP32 Dev Board · connected ideas, built with hardware.</text>
+</svg>

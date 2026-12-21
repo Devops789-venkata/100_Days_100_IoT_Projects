@@ -96,7 +96,8 @@ This project is a perfect foundation for countless wireless automation tasks. Ha
 
 ---
 
-###  Author
+## Author
 
--   **Name:** Kritish
--   **GitHub:** [Kritish Mohapatra](https://github.com/kritishmohapatra)
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer

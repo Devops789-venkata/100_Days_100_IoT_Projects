@@ -72,11 +72,11 @@ print(sta.config('mac'))
 
 ---
 
-##  Author
+## Author
 
-- **Name:** Kritish Mohapatra 
-- **GitHub:** [Kritish Mohapatra](https://github.com/kritishmohapatra)
----
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer
 
 ##  License
 This project is licensed under the **MIT License** – you are free to use, modify, and distribute it.  

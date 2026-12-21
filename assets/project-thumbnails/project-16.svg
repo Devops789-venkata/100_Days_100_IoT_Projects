@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1720"/><stop offset="1" stop-color="#142d34"/></linearGradient><radialGradient id="glow"><stop stop-color="hsl(197 83% 58%)" stop-opacity=".26"/><stop offset="1" stop-color="hsl(197 83% 58%)" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="560" fill="url(#bg)"/><circle cx="665" cy="210" r="290" fill="url(#glow)"/>
+<g fill="none" stroke="hsl(197 70% 62%)" stroke-opacity=".28" stroke-width="2"><path d="M0 95h170l38 38h154"/><path d="M900 410H730l-44-44H590"/><path d="M120 560V440l48-48h90"/><path d="M820 0v115l-58 58h-62"/><circle cx="170" cy="95" r="5" fill="#70e0c0"/><circle cx="730" cy="410" r="5" fill="#70e0c0"/></g>
+<rect x="530" y="145" width="290" height="215" rx="14" fill="#102126" stroke="hsl(197 78% 65%)" stroke-width="5"/><path d="M530 190h290" stroke="#345158" stroke-width="4"/><circle cx="554" cy="167" r="6" fill="#ff7777"/><circle cx="576" cy="167" r="6" fill="#eacb68"/><rect x="560" y="220" width="90" height="105" rx="8" fill="#172a30" stroke="#38545b" stroke-width="3"/><circle cx="605" cy="257" r="19" fill="#70e0c0"/><path d="M579 296h52m-52 15h36" stroke="#90aaa9" stroke-width="5" stroke-linecap="round"/><path d="M690 230h88m-88 30h68m-68 30h80" stroke="hsl(197 78% 65%)" stroke-width="8" stroke-linecap="round"/><path d="M650 360v38m-45 0h90" stroke="#547278" stroke-width="6" stroke-linecap="round"/>
+<text x="66" y="94" fill="#70e0c0" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">PROJECT 16 · AGRICULTURE</text>
+<text x="66" y="395" fill="#f3f7f5" font-family="Arial,sans-serif" font-size="34" font-weight="700">ESP32 Smart Irrigation Monitor …</text>
+<text x="66" y="440" fill="#9db0b4" font-family="Arial,sans-serif" font-size="19">ESP32 · connected ideas, built with hardware.</text>
+</svg>

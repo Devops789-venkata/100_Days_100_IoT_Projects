@@ -85,8 +85,8 @@ Here are some enhancements that can be added to this project:
 - Implement **sensor-based displays** (temperature, gas level, etc.).
 
 
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-MicroPython | ESP32 | Embedded Systems | IoT Projects 
-- GitHub: [https://github.com/kritishmohapatra]
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer

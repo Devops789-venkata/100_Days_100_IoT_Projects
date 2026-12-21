@@ -103,13 +103,11 @@ This project demonstrates:
 
 ---
 
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-B.Tech Electrical Engineering  
-Embedded Systems & IoT Enthusiast  
+**Venkataramana Budisetti**
 
----
+DevOps and IOT and Robotics Engineer
 
 ##  License
 

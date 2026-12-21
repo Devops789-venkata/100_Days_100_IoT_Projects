@@ -87,13 +87,11 @@ Frequency is set to 50 Hz, standard for most hobby servos.
 - If the MQTT connection drops, the Pico resets automatically via `machine.reset()`.
 - `keepalive` is set to 3600 seconds; reduce if your broker aggressively disconnects idle clients.
 - The `check_msg()` polling interval is 1 second. Lower it for more responsive control.
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-B.Tech Electrical Engineering (3rd Year)  
-IoT | Embedded Systems | MicroPython | ESP32  
+**Venkataramana Budisetti**
 
----
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

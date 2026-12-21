@@ -97,9 +97,8 @@ This project demonstrates how to control a **DC Brushless Fan** using a **relay 
 
 ---
 
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-MicroPython | ESP32 | Embedded Systems | IoT Projects  
-GitHub: [https://github.com/kritishmohapatra]
+**Venkataramana Budisetti**
 
+DevOps and IOT and Robotics Engineer

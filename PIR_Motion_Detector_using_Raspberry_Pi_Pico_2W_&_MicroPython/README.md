@@ -116,8 +116,8 @@ You can enhance this project with additional features:
 - Send the captured image to Telegram/Email
 
 ---
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-MicroPython | ESP32 | Embedded Systems | IoT Projects  
-GitHub: [https://github.com/kritishmohapatra]
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer

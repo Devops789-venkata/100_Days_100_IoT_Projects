@@ -79,8 +79,8 @@ Analog Value: 4095, Level: 10, LEDs ON: [2, 4, 5, 12, 13, 14, 15, 16, 17, 18]
 
 ---
 
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-MicroPython | ESP32 | Embedded Systems | IoT Projects  
-GitHub: [https://github.com/kritishmohapatra]
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer

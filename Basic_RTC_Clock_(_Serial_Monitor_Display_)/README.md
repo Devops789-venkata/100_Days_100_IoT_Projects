@@ -86,6 +86,8 @@ import time      # For delay and time conversion
 import urtc      # For DS3231 RTC module 
 ```
 ---
-### Author 
--  Made by Kritish Mohapatra
-- Day 9 - MicroPython Projects Series
+## Author
+
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer

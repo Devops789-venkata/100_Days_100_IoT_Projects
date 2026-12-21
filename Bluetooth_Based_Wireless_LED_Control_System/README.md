@@ -88,8 +88,7 @@ LED → Onboard LED (`"LED"`) OR external LED on any GPIO pin.
 
 ---
 ## Author
-**Kritish Mohapatra**
 
-Embedded Systems & IoT Enthusiast
+**Venkataramana Budisetti**
 
-MicroPython • ESP32 • Robotics • Electronics
+DevOps and IOT and Robotics Engineer

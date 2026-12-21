@@ -104,12 +104,8 @@ led_pwm.duty(pwm_duty)
 
 ---
 
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-Third Year B.Tech, Electrical Engineering  
-📡 Focused on IoT, Embedded Systems, and MicroPython Projects  
+**Venkataramana Budisetti**
 
----
-
-⭐ If you like this project, give it a **star** on GitHub and follow for more IoT projects!
+DevOps and IOT and Robotics Engineer

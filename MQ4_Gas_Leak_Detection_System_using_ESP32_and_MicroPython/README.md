@@ -72,13 +72,11 @@ This project uses an **MQ4 gas sensor**, an **ESP32** board, and **MicroPython**
 -  **Multi-Gas Support**: Extend system to support multiple MQ sensors (e.g., MQ-135, MQ-2).
 
 
-##  Author
+## Author
 
--  Kritish Mohapatra
+**Venkataramana Budisetti**
 
-
-
----
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Like this project?
 

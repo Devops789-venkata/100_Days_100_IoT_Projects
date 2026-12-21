@@ -51,13 +51,11 @@ This project reads NMEA sentences from a NEO-6M GPS module over UART, parses the
 $GPRMC,192338.00,A,2219.35650,N,08718.47165,E,0.352,,150626,,,A*7A
 Parsed -> time: 00:53:38 IST, lat: 22.32261, lon: 87.30786, speed: 0.65 km/h
 ```
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-B.Tech Electrical Engineering (3rd Year)  
-IoT | Embedded Systems | MicroPython | ESP32  
+**Venkataramana Budisetti**
 
----
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

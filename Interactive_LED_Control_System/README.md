@@ -108,8 +108,7 @@ Here's the circuit diagram for this project:
 This project provides a foundation for controlling RGB LEDs using Python and a GUI.
 
 ## Author
-**Kritish Mohapatra**
 
-Embedded Systems & IoT Enthusiast
+**Venkataramana Budisetti**
 
-MicroPython • ESP32 • Robotics • Electronics
+DevOps and IOT and Robotics Engineer

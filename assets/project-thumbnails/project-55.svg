@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1720"/><stop offset="1" stop-color="#142d34"/></linearGradient><radialGradient id="glow"><stop stop-color="hsl(230 83% 58%)" stop-opacity=".26"/><stop offset="1" stop-color="hsl(230 83% 58%)" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="560" fill="url(#bg)"/><circle cx="665" cy="210" r="290" fill="url(#glow)"/>
+<g fill="none" stroke="hsl(230 70% 62%)" stroke-opacity=".28" stroke-width="2"><path d="M0 95h170l38 38h154"/><path d="M900 410H730l-44-44H590"/><path d="M120 560V440l48-48h90"/><path d="M820 0v115l-58 58h-62"/><circle cx="170" cy="95" r="5" fill="#70e0c0"/><circle cx="730" cy="410" r="5" fill="#70e0c0"/></g>
+<g stroke="hsl(230 78% 65%)" stroke-width="4" fill="none"><path d="M580 190l74 52m-74 0 74-52m0 52 72-52m-72 52 72 52m-144-52 72 52m72-52 72 52"/><circle cx="580" cy="190" r="13" fill="#132a30"/><circle cx="580" cy="242" r="13" fill="#132a30"/><circle cx="580" cy="294" r="13" fill="#132a30"/><circle cx="654" cy="242" r="18" fill="#17343a"/><circle cx="726" cy="190" r="13" fill="#132a30"/><circle cx="726" cy="242" r="13" fill="#132a30"/><circle cx="726" cy="294" r="13" fill="#132a30"/></g><text x="600" y="370" fill="#d8f56a" font-family="Arial,sans-serif" font-size="18">EDGE INFERENCE</text>
+<text x="66" y="94" fill="#70e0c0" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">PROJECT 55 · HEALTH &amp; SAFETY</text>
+<text x="66" y="395" fill="#f3f7f5" font-family="Arial,sans-serif" font-size="34" font-weight="700">ESP32 Air Quality Alert Station…</text>
+<text x="66" y="440" fill="#9db0b4" font-family="Arial,sans-serif" font-size="19">ESP32 · connected ideas, built with hardware.</text>
+</svg>

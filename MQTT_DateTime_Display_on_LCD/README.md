@@ -88,13 +88,11 @@ The device subscribes to the `datetime` topic and expects a JSON payload:
 - `client.wait_msg()` is blocking — it waits for the next MQTT message before continuing. Swap with `client.check_msg()` if you need non-blocking behavior.
 - I2C address is auto-detected via `i2c.scan()[0]`. If you have multiple I2C devices, hardcode the address (commonly `0x27` or `0x3F`).
 
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-B.Tech Electrical Engineering (3rd Year)  
-IoT | Embedded Systems | MicroPython | ESP32  
+**Venkataramana Budisetti**
 
----
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

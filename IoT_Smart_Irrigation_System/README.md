@@ -120,11 +120,10 @@ This project enables **real-time soil moisture monitoring** and **manual pump co
 5.  ESP32-S3 & MicroPython Learning Projects
 
 ## Author
-**Kritish Mohapatra**  
-B.Tech Electrical Engineering (3rd Year)  
-IoT | Embedded Systems | MicroPython | ESP32  
 
----
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

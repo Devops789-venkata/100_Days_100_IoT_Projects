@@ -109,11 +109,10 @@ https://github.com/user-attachments/assets/bef6c9de-e6a4-403e-8396-ddf06b5a8266
 * Improve error handling and robustness.
 
 ## Author
-**Kritish Mohapatra**  
-B.Tech Electrical Engineering (3rd Year)  
-IoT | Embedded Systems | MicroPython | ESP32  
 
----
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

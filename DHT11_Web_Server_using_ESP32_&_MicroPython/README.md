@@ -81,7 +81,8 @@ If you found this project helpful, give it a star on GitHub! Your support helps 
 ---
 
 
-##  Author
+## Author
 
-- **Name:** Kritish Mohapatra 
-- **GitHub:** [Kritish Mohapatra](https://github.com/kritishmohapatra)
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer

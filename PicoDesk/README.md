@@ -145,9 +145,8 @@ Reboot your Pico. OLED 1 will show the IP address — open it in your phone brow
 
 
 
-## 🙌 Author
+## Author
 
-Made with ❤️ by [Kritish Mohapatra](https://github.com/kritishmohapatra)
+**Venkataramana Budisetti**
 
-
-If you build this, tag me on X / Reddit / LinkedIn — would love to see it! 🔥
+DevOps and IOT and Robotics Engineer

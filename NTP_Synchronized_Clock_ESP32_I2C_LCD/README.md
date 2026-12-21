@@ -75,13 +75,11 @@ TZ_OFFSET = 5*3600 + 30*60   # IST (UTC +5:30) — change for your timezone
 
 ---
 
-##  Author
+## Author
 
-**Kritish Mohapatra**  
-B.Tech Electrical Engineering (3rd Year)  
-IoT | Embedded Systems | MicroPython | ESP32  
+**Venkataramana Budisetti**
 
----
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

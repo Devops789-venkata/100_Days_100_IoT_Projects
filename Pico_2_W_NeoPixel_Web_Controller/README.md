@@ -124,15 +124,11 @@ Open that URL in your browser (phone or PC on the **same WiFi network**).
 
 ---
 
-##  Author
+## Author
 
-**Kritish Mohapatra**
+**Venkataramana Budisetti**
 
-B.Tech Electrical Engineering (3rd Year)
-
-IoT | Embedded Systems | MicroPython | ESP32
-
----
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

@@ -108,10 +108,8 @@ When all three are combined in different intensities, you get different colors â
 
 ---
 
-##  Author  
+## Author
 
-**Kritish Mohapatra**  
-Part of *100 Days 100 IoT Projects* â€” MicroPython Series   
-Focused on **IoT**, **Embedded Systems**, and **Smart Automation Projects**.  
+**Venkataramana Budisetti**
 
- *For collaborations or learning content, stay tuned on upcoming projects!*  
+DevOps and IOT and Robotics Engineer

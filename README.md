@@ -231,14 +231,3 @@ Thanks to these amazing people for supporting this project:
   </tr>
 </table>
 
-##  Author
-
-**Kritish Mohapatra**  
- Third Year B.Tech – Electrical Engineering  
- Interests: IoT | Embedded Systems | MicroPython | Automation  
- Building in public through #100DaysOfIoT
-
-
----
-
-⭐ If you like this repository, give it a **star** on GitHub and follow for more IoT projects!

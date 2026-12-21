@@ -94,17 +94,11 @@ This project demonstrates controlling the onboard LED of an ESP32 via Bluetooth 
 
 ---
 
-##  Author
+## Author
 
-**Kritish Mohapatra**
+**Venkataramana Budisetti**
 
-B.Tech Electrical Engineering — 3rd Year
-
-IoT | Embedded Systems | MicroPython | ESP32
-
-OUTR, Bhubaneswar
-
----
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 

@@ -48,7 +48,8 @@ It’s an excellent project to understand **GPIO control** and **basic display i
 ### Circuit Diagram
 ![Circuit Diagram](Circuit_Diagram/circuit_image.png)
 
-##  Author
+## Author
 
-- **Name:** Kritish Mohapatra 
-- **GitHub:** [Kritish Mohapatra](https://github.com/kritishmohapatra)
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer

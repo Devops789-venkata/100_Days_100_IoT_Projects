@@ -96,11 +96,10 @@ X=4095  Y=   0  SW=0  -> PRESSED
 This project is Day 69 of the [100 Days of IoT](https://github.com/kritishmohapatra/100_Days_100_IoT_Projects) challenge.
 
 ## Author
-**Kritish Mohapatra**  
-B.Tech Electrical Engineering (3rd Year)  
-IoT | Embedded Systems | MicroPython | ESP32  
 
----
+**Venkataramana Budisetti**
+
+DevOps and IOT and Robotics Engineer
 
 ## ⭐ Support
 
